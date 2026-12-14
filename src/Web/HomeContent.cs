@@ -10,6 +10,11 @@ public static class HomeContent
 
     public const string HeroMessage = "Now powered by GitHub Copilot (GHCP)";
 
+    public const string CookieConsentCookieName = "parts-unlimited-cookie-consent";
+    public const string CookieConsentHeading = "Cookie Consent";
+    public const string CookieConsentMessage = "We use cookies to understand site traffic and remember your cookie preferences.";
+    public const string CookieConsentPrivacyLinkText = "Privacy Policy";
+
     // User Story: "Add a 'What's New' highlights section to the home page".
     public static readonly IReadOnlyList<string> Highlights = new[]
     {
