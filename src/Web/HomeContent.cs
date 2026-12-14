@@ -6,8 +6,9 @@ namespace GhAdoE2eDemo.Web;
 /// </summary>
 public static class HomeContent
 {
-    // User Story: "Update the home page hero banner text".
-    public const string HeroBanner = "Welcome to Parts Unlimited - now powered by GitHub Copilot";
+    public const string Title = "Welcome to Parts Unlimited v3.1";
+
+    public const string HeroMessage = "Now powered by GitHub Copilot (GHCP)";
 
     public const string CookieConsentCookieName = "parts-unlimited-cookie-consent";
     public const string CookieConsentHeading = "Cookie Consent";
